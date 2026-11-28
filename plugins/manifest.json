@@ -9,6 +9,11 @@
     "entry": "same-tab/dist/same-tab.js",
     "description": "Opens links in the current tab by default."
   },
+  "equal-columns": {
+    "version": "1.0.0",
+    "entry": "equal-columns/dist/equal-columns.js",
+    "description": "Shares page column width equally on desktop."
+  },
   "search-enhanced": {
     "version": "2.0.0",
     "entry": "search-enhanced/dist/search-enhanced.js",
