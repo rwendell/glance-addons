@@ -168,6 +168,10 @@ moved here in 4.0.0; older managers read the old root path.
 
 ## Adding plugins
 
+CSS entries work the same way: a manifest entry can point at a `.css` file, and
+the manager loads it as a stylesheet before importing JavaScript plugins. The
+`plugins.json` format is unchanged; `config` is ignored for CSS entries.
+
 | Field | Description |
 | ----- | ----------- |
 | `plugin` | Remote plugin source as `owner/repo:plugin`. Can also be a URI/URL |

@@ -1,0 +1,13 @@
+/* Equal-width page columns on the Media and Homelab pages.
+ * Glance requires at least one full column; this keeps the three columns
+ * equal without changing the page definitions. */
+@media (min-width: 1191px) {
+    body:has(.nav-item-current[href="/media"]) .page-columns > .page-column-small,
+    body:has(.nav-item-current[href="/media"]) .page-columns > .page-column-full,
+    body:has(.nav-item-current[href="/homelab"]) .page-columns > .page-column-small,
+    body:has(.nav-item-current[href="/homelab"]) .page-columns > .page-column-full {
+        flex: 1 1 0;
+        width: auto;
+        min-width: 0;
+    }
+}

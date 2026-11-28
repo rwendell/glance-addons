@@ -6,9 +6,9 @@ Plugins and widgets for [Glance](https://github.com/glanceapp/glance).
 
 | Plugin | Version | Description |
 | ------ | ------- | ----------- |
-| [Plugin Manager](plugins/plugin-manager/) | 4.0.2 | Resolves and loads the other plugins in the browser. |
+| [Plugin Manager](plugins/plugin-manager/) | 4.1.0 | Resolves and loads the other plugins in the browser. |
 | [Same Tab](plugins/same-tab/) | 1.0.0 | Opens links in the current tab by default. |
-| [Equal Columns](plugins/equal-columns/) | 1.0.0 | Shares page column width equally on desktop. |
+| [Equal Columns](plugins/equal-columns/) | 1.1.0 | Equal-width page columns on the Media and Homelab pages (CSS plugin). |
 | [Enhanced Search](plugins/search-enhanced/) | 2.0.0 | Opens URLs from the search bar and shows Google suggestions. |
 | [Theme Switcher](plugins/theme-switcher/) | 3.0.0 | Switches a colorscheme's light and dark palettes. Adds a light/dark/system control to the header. |
 

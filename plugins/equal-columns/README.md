@@ -1,12 +1,9 @@
 # Equal Columns for Glance
 
-Makes the page columns share the available width equally on desktop. Glance's
-layout requires at least one `full` column, so pages that would look better with
-three equal columns cannot express that in YAML; this plugin adds the missing
-layout without changing the page definition.
+Equal-width page columns on the Media and Homelab pages.
 
-It only changes column widths. Below the breakpoint Glance's normal stacked
-mobile layout is left untouched.
+This is a **CSS plugin**: the plugin manager loads stylesheet entries the same
+way as JavaScript plugins, so the install is identical.
 
 ## Install
 
@@ -15,33 +12,22 @@ Add this entry to the `plugins` array in `~/.config/glance/plugins.json`:
 ```json
 {
   "plugin": "rwendell/glance-addons:equal-columns",
-  "version": false,
-  "config": {
-    "pages": ["homelab"]
-  }
+  "version": false
 }
 ```
 
-Standalone: copy `dist/equal-columns.js` to `~/.config/glance/assets/`.
+No `config` is needed. The CSS targets the `media` and `homelab` page slugs.
 
-```yaml
-document:
-  head: |
-    <script type="module">
-      import setup from "/assets/equal-columns.js";
-      setup({ pages: ["homelab"] });
-    </script>
+## How it works
+
+The manifest entry points at `dist/equal-columns.css`. The plugin manager loads
+it as a stylesheet before importing the JavaScript plugins, and the rule only
+applies at Glance's desktop breakpoint (1191px), so the stacked mobile layout is
+untouched.
+
+If you rename the pages, update the `href` selectors in the CSS:
+
+```css
+body:has(.nav-item-current[href="/media"]) ...
+body:has(.nav-item-current[href="/homelab"]) ...
 ```
-
-## Configuration
-
-| Option | Required | Default | Description |
-| ------ | -------- | ------- | ----------- |
-| `pages` | yes | | Page slugs to affect, for example `["homelab"]`. |
-| `minWidth` | no | `1191` | Desktop breakpoint in pixels. Keep it at Glance's breakpoint (1191) so the mobile layout is not affected. |
-
-## Notes
-
-- The plugin waits for the page columns to be rendered before marking them.
-- It adds a single `<style>` element with the breakpoint rule; removing the
-  plugin entry removes the effect.

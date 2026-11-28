@@ -1085,7 +1085,35 @@ declare const pageData: GlancePageData | undefined;
 		}
 
 		for (const plan of plans) {
+			if (!new URL(plan.url).pathname.endsWith(".css")) {
+				continue;
+			}
+
 			try {
+				await loadStylesheet(plan.url);
+
+				if (plan.local) {
+					lock.plugins[plan.name] = {
+						local: true,
+						path: new URL(plan.url).pathname,
+						version: "",
+						resolvedAt: Date.now(),
+					};
+				}
+			} catch (error) {
+				console.error(
+					`[GlancePlugins] Failed to load ${plan.name}:`,
+					error,
+				);
+			}
+		}
+
+		for (const plan of plans) {
+			try {
+				if (new URL(plan.url).pathname.endsWith(".css")) {
+					continue;
+				}
+
 				const module = await importModule(plan.url);
 				const setup = module.default;
 
