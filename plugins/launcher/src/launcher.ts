@@ -8,7 +8,7 @@
  * No config. `/` opens the palette; the header button does too.
  */
 
-export const version = "1.0.3";
+export const version = "1.0.4";
 
 const STYLE_ID = "glance-launcher-style";
 const OVERLAY_ID = "glance-launcher";
@@ -82,10 +82,23 @@ function navPages(): NavPage[] {
     return pages;
 }
 
+function appBase(): string {
+    const first = document.querySelector<HTMLAnchorElement>(
+        ".desktop-navigation a[href]",
+    );
+
+    if (!first) {
+        return "/";
+    }
+
+    const path = new URL(first.href, location.href).pathname;
+    return path.slice(0, path.lastIndexOf("/") + 1) || "/";
+}
+
 async function pageItems(page: NavPage): Promise<LauncherItem[]> {
     const response = await fetch(
         new URL(
-            `/api/pages/${encodeURIComponent(page.slug)}/content/`,
+            `${appBase()}api/pages/${encodeURIComponent(page.slug)}/content/`,
             location.origin,
         ),
         { credentials: "same-origin" },

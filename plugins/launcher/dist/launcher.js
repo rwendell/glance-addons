@@ -7,7 +7,7 @@
  *
  * No config. `/` opens the palette; the header button does too.
  */
-export const version = "1.0.3";
+export const version = "1.0.4";
 const STYLE_ID = "glance-launcher-style";
 const OVERLAY_ID = "glance-launcher";
 const TRIGGER_CLASS = "glance-launcher-trigger";
@@ -47,8 +47,16 @@ function navPages() {
     }
     return pages;
 }
+function appBase() {
+    const first = document.querySelector(".desktop-navigation a[href]");
+    if (!first) {
+        return "/";
+    }
+    const path = new URL(first.href, location.href).pathname;
+    return path.slice(0, path.lastIndexOf("/") + 1) || "/";
+}
 async function pageItems(page) {
-    const response = await fetch(new URL(`/api/pages/${encodeURIComponent(page.slug)}/content/`, location.origin), { credentials: "same-origin" });
+    const response = await fetch(new URL(`${appBase()}api/pages/${encodeURIComponent(page.slug)}/content/`, location.origin), { credentials: "same-origin" });
     if (!response.ok) {
         throw new Error(`${page.title}: HTTP ${response.status}`);
     }

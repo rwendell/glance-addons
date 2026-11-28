@@ -15,7 +15,7 @@
     "description": "Equal-width columns on small/full/small pages (CSS plugin)."
   },
   "launcher": {
-    "version": "1.0.3",
+    "version": "1.0.4",
     "entry": "launcher/dist/launcher.js",
     "description": "Command-palette search over dashboard links."
   },
