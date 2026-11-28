@@ -1,0 +1,4 @@
+/* Widgets marked with the glance-collapsible class start collapsed. */
+.widget.glance-collapsible:not(.glance-expanded) > .widget-content {
+    display: none;
+}

@@ -8,7 +8,9 @@ Plugins and widgets for [Glance](https://github.com/glanceapp/glance).
 | ------ | ------- | ----------- |
 | [Plugin Manager](plugins/plugin-manager/) | 4.1.0 | Resolves and loads the other plugins in the browser. |
 | [Same Tab](plugins/same-tab/) | 1.0.0 | Opens links in the current tab by default. |
-| [Equal Columns](plugins/equal-columns/) | 1.1.0 | Equal-width page columns on the Media and Homelab pages (CSS plugin). |
+| [Equal Columns](plugins/equal-columns/) | 1.2.0 | Equal-width page columns on every page (CSS plugin). |
+| [Collapsible CSS](plugins/collapsible/) | 1.0.0 | Hides collapsible widget content until expanded (CSS plugin). |
+| [Collapsible](plugins/collapsible/) | 1.0.0 | Adds expand/collapse controls to collapsible widgets. |
 | [Enhanced Search](plugins/search-enhanced/) | 2.0.0 | Opens URLs from the search bar and shows Google suggestions. |
 | [Theme Switcher](plugins/theme-switcher/) | 3.0.0 | Switches a colorscheme's light and dark palettes. Adds a light/dark/system control to the header. |
 

@@ -10,9 +10,19 @@
     "description": "Opens links in the current tab by default."
   },
   "equal-columns": {
-    "version": "1.1.0",
+    "version": "1.2.0",
     "entry": "equal-columns/dist/equal-columns.css",
     "description": "Equal-width page columns (CSS plugin)."
+  },
+  "collapsible-css": {
+    "version": "1.0.0",
+    "entry": "collapsible/dist/collapsible.css",
+    "description": "Hides collapsible widget content until expanded (CSS plugin)."
+  },
+  "collapsible": {
+    "version": "1.0.0",
+    "entry": "collapsible/dist/collapsible.js",
+    "description": "Adds expand/collapse controls to collapsible widgets."
   },
   "search-enhanced": {
     "version": "2.0.0",
