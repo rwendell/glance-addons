@@ -1,6 +1,6 @@
 # Equal Columns for Glance
 
-Equal-width page columns on every page.
+Equal-width page columns on the Media and Homelab pages.
 
 This is a **CSS plugin**: the plugin manager loads stylesheet entries the same
 way as JavaScript plugins, so the install is identical to any other addon.
@@ -16,7 +16,8 @@ Add this entry to the `plugins` array in `~/.config/glance/plugins.json`:
 }
 ```
 
-No `config` is needed.
+No `config` is needed. If you rename the pages, update the `href` selectors in
+the CSS.
 
 ## How it works
 
