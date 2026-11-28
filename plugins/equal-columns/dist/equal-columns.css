@@ -1,9 +1,8 @@
-/* Equal-width page columns on the Media and Homelab pages. */
+/* Equal-width columns on pages laid out as small / full / small.
+ * Other column layouts are left alone. */
 @media (min-width: 1191px) {
-    body:has(.nav-item-current[href="/media"]) .page-columns > .page-column-small,
-    body:has(.nav-item-current[href="/media"]) .page-columns > .page-column-full,
-    body:has(.nav-item-current[href="/homelab"]) .page-columns > .page-column-small,
-    body:has(.nav-item-current[href="/homelab"]) .page-columns > .page-column-full {
+    .page-columns:has(> .page-column-small:first-child):has(> .page-column-small:last-child) > .page-column-small,
+    .page-columns:has(> .page-column-small:first-child):has(> .page-column-small:last-child) > .page-column-full {
         flex: 1 1 0;
         width: auto;
         min-width: 0;

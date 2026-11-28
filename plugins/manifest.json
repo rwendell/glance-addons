@@ -10,9 +10,9 @@
     "description": "Opens links in the current tab by default."
   },
   "equal-columns": {
-    "version": "1.3.0",
+    "version": "1.3.1",
     "entry": "equal-columns/dist/equal-columns.css",
-    "description": "Equal-width page columns on Media and Homelab (CSS plugin)."
+    "description": "Equal-width columns on small/full/small pages (CSS plugin)."
   },
   "launcher": {
     "version": "1.0.0",
