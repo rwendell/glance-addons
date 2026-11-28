@@ -7,7 +7,7 @@
  * those itself.
  */
 
-export const version = "1.0.0";
+export const version = "1.0.1";
 
 const SELECTOR = 'a[target="_blank"]';
 

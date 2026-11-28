@@ -18,7 +18,7 @@ export interface ThemeSwitcherConfig {
     colorscheme: string;
 }
 
-export const version = "3.0.0";
+export const version = "3.0.1";
 
 const NAME = "theme-switcher";
     const ATTRIBUTE = "data-glance-scheme";
