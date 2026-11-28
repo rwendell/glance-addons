@@ -7,7 +7,7 @@
  *
  * No config. `/` opens the palette; the header button does too.
  */
-export const version = "1.0.1";
+export const version = "1.0.2";
 const STYLE_ID = "glance-launcher-style";
 const OVERLAY_ID = "glance-launcher";
 const TRIGGER_CLASS = "glance-launcher-trigger";
@@ -207,7 +207,6 @@ function buildIcon(item) {
         image.className = "glance-launcher-icon";
         image.src = item.icon;
         image.alt = "";
-        image.loading = "lazy";
         return image;
     }
     const fallback = document.createElement("span");
@@ -493,8 +492,8 @@ html.glance-launcher-open {
 
 .glance-launcher-icon {
     flex-shrink: 0;
-    width: 1.55rem;
-    height: 1.55rem;
+    width: 2rem;
+    height: 2rem;
     object-fit: contain;
 }
 .glance-launcher-icon-fallback {
