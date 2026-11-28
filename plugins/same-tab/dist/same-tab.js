@@ -1,6 +1,6 @@
 // Generated from plugins/same-tab/src/same-tab.ts by tsdown. Do not edit.
 // plugins/same-tab/src/same-tab.ts
-const version = "1.0.0";
+const version = "1.0.1";
 const SELECTOR = "a[target=\"_blank\"]";
 let initialized = false;
 let scheduled = false;
