@@ -7,7 +7,7 @@
  *
  * No config. `/` opens the palette; the header button does too.
  */
-export const version = "1.0.0";
+export const version = "1.0.1";
 const STYLE_ID = "glance-launcher-style";
 const OVERLAY_ID = "glance-launcher";
 const TRIGGER_CLASS = "glance-launcher-trigger";
@@ -141,7 +141,7 @@ function isSubsequence(needle, haystack) {
 function matchScore(item, query) {
     const q = query.trim().toLowerCase();
     if (!q) {
-        return item.kind === "page" ? 10 : 0;
+        return item.kind === "page" ? 0 : 10;
     }
     const title = item.title.toLowerCase();
     const category = item.category.toLowerCase();
