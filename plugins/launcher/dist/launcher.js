@@ -7,7 +7,7 @@
  *
  * No config. `/` opens the palette; the header button does too.
  */
-export const version = "1.0.2";
+export const version = "1.0.3";
 const STYLE_ID = "glance-launcher-style";
 const OVERLAY_ID = "glance-launcher";
 const TRIGGER_CLASS = "glance-launcher-trigger";
@@ -446,8 +446,8 @@ html.glance-launcher-open {
 .glance-launcher-panel {
     display: flex;
     flex-direction: column;
-    width: min(42rem, 100%);
-    max-height: min(70vh, 38rem);
+    width: min(52rem, 100%);
+    max-height: min(70vh, 46rem);
     overflow: hidden;
     border: 1px solid var(--color-widget-content-border);
     border-radius: 12px;
@@ -458,13 +458,13 @@ html.glance-launcher-open {
 
 .glance-launcher-input {
     width: 100%;
-    padding: 1rem 1.15rem;
+    padding: 1.15rem 1.3rem;
     border: 0;
     border-bottom: 1px solid var(--color-separator);
     background: transparent;
     color: inherit;
     font: inherit;
-    font-size: 1rem;
+    font-size: 1.5rem;
     outline: none;
 }
 .glance-launcher-input::placeholder {
@@ -480,9 +480,9 @@ html.glance-launcher-open {
 
 .glance-launcher-item {
     display: flex;
-    gap: 0.75rem;
+    gap: 0.9rem;
     align-items: center;
-    padding: 0.6rem 0.7rem;
+    padding: 0.7rem 0.85rem;
     border-radius: 8px;
     cursor: pointer;
 }
@@ -492,8 +492,8 @@ html.glance-launcher-open {
 
 .glance-launcher-icon {
     flex-shrink: 0;
-    width: 2rem;
-    height: 2rem;
+    width: 2.4rem;
+    height: 2.4rem;
     object-fit: contain;
 }
 .glance-launcher-icon-fallback {
@@ -511,22 +511,22 @@ html.glance-launcher-open {
 .glance-launcher-title {
     overflow: hidden;
     color: var(--color-text-base);
-    font-size: 0.95rem;
+    font-size: 1.5rem;
     text-overflow: ellipsis;
     white-space: nowrap;
 }
 .glance-launcher-meta {
     overflow: hidden;
     color: var(--color-text-subdue);
-    font-size: 0.72rem;
+    font-size: 1.3rem;
     text-overflow: ellipsis;
     white-space: nowrap;
 }
 
 .glance-launcher-empty {
-    padding: 1.4rem 1rem;
+    padding: 1.6rem 1rem;
     color: var(--color-text-subdue);
-    font-size: 0.85rem;
+    font-size: 1.2rem;
     text-align: center;
 }
 
@@ -537,7 +537,7 @@ html.glance-launcher-open {
     padding: 0.55rem 0.9rem;
     border-top: 1px solid var(--color-separator);
     color: var(--color-text-subdue);
-    font-size: 0.68rem;
+    font-size: 0.9rem;
 }
 .glance-launcher-footer kbd {
     padding: 0 0.28rem;
