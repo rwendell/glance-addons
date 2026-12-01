@@ -216,7 +216,7 @@ else
         printf '\n'
         printf 'document:\n'
         printf '  head: |\n'
-        printf '    <script src="%s"></script>\n' "$SCRIPT_SRC"
+        printf '    <script defer src="%s"></script>\n' "$SCRIPT_SRC"
         printf '\n'
         printf 'pages:\n'
 

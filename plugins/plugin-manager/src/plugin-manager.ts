@@ -8,10 +8,11 @@
  * Local plugins are ES module URLs. They take precedence over remote plugins.
  *
  * Load it locally:
- *   <script src="/assets/plugin-manager.js"></script>
+ *   <script defer src="/assets/plugin-manager.js"></script>
  *
  * Load it from a URL and inline the config:
  *   <script
+ *     defer
  *     src="https://cdn.jsdelivr.net/gh/rwendell/glance-addons@main/plugins/plugin-manager/dist/plugin-manager.js"
  *     data-config='{"plugins":[{"plugin":"rwendell/glance-addons:theme-switcher","config":{"colorscheme":"kissa"}}]}'></script>
  *

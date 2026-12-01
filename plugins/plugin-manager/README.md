@@ -38,11 +38,14 @@ server:
 
 document:
   head: |
-    <script src="https://cdn.jsdelivr.net/gh/rwendell/glance-addons@main/plugins/plugin-manager/dist/plugin-manager.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/gh/rwendell/glance-addons@main/plugins/plugin-manager/dist/plugin-manager.js"></script>
 
 pages:
   - $include: pages/home.yml
 ```
+
+`defer` keeps a slow jsDelivr response from blocking the whole page. If you
+already have a generated `glance.yml`, add `defer` to its manager tag by hand.
 
 Each `pages/*.yml` file is one list item:
 
@@ -90,7 +93,7 @@ Point the manager at jsDelivr and keep `plugins.json`:
 ```yaml
 document:
   head: |
-    <script src="https://cdn.jsdelivr.net/gh/rwendell/glance-addons@main/plugins/plugin-manager/dist/plugin-manager.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/gh/rwendell/glance-addons@main/plugins/plugin-manager/dist/plugin-manager.js"></script>
 ```
 
 The manager fetches `<base-url>/assets/plugins.json` and themes from
@@ -126,6 +129,7 @@ and pass the same object through `data-config`:
 document:
   head: |
     <script
+      defer
       src="https://cdn.jsdelivr.net/gh/rwendell/glance-addons@main/plugins/plugin-manager/dist/plugin-manager.js"
       data-config='{"plugins":[
         {"plugin":"rwendell/glance-addons:theme-switcher","config":{"colorscheme":"kissa"}},

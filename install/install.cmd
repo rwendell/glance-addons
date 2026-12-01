@@ -196,7 +196,7 @@ if "%GENERATED%"=="1" (
         echo.
         echo document:
         echo   head: ^|
-        echo     ^<script src="%SCRIPT_SRC%"^>^</script^>
+        echo     ^<script defer src="%SCRIPT_SRC%"^>^</script^>
         echo.
         echo pages:
         if exist "%HOME_PAGE%" echo   - $include: pages/home.yml
