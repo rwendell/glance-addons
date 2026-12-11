@@ -14,6 +14,11 @@
     "entry": "equal-columns/dist/equal-columns.css",
     "description": "Equal-width columns on small/full/small pages (CSS plugin)."
   },
+  "merged-cards": {
+    "version": "1.0.0",
+    "entry": "merged-cards/dist/merged-cards.css",
+    "description": "Consistent sections for cards that merge several feeds (CSS plugin)."
+  },
   "launcher": {
     "version": "1.0.4",
     "entry": "launcher/dist/launcher.js",

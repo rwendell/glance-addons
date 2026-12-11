@@ -1,0 +1,30 @@
+/*
+ * Merged Cards for Glance
+ *
+ * A merged card is a widget whose content is split into several sections,
+ * each introduced by an <h3 class="section-title">. Cards like Movies, Games
+ * and GitHub hand-write those sections, and their item sizes drifted between
+ * pages. Keep the section rhythm and title scale in one place.
+ *
+ * The plugin matches the rendered structure, not page or widget names, so a
+ * new merged card gets the same treatment without a config change.
+ */
+
+.widget:has(> .widget-content > .section-title) > .widget-content > .section-title {
+    margin-block: 1.5rem 1rem;
+}
+
+.widget:has(> .widget-content > .section-title) > .widget-content > .section-title:first-child {
+    margin-block-start: 0;
+}
+
+/* .size-title-dynamic grows to h3 in a full column. A merged card keeps the
+ * same item scale on every page. */
+.widget:has(> .widget-content > .section-title) .widget-content :is(.size-h4, .size-title-dynamic) {
+    font-size: var(--font-size-h4);
+}
+
+/* Keep the metadata line at the same size as the other merged cards. */
+.widget:has(> .widget-content > .section-title) .widget-content .size-h5 {
+    font-size: var(--font-size-h6);
+}
